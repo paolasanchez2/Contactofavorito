@@ -22,9 +22,10 @@ namespace appTestPOO
       get { return email; }
       set { email = value; }
     }
-   
-    //Constructor
-    public Contacto() : base()
+        public bool EsFavorito { get; set; } = false;
+
+        //Constructor
+        public Contacto() : base()
     {
       telefono = "";
       email = "";

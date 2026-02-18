@@ -20,230 +20,263 @@
       base.Dispose(disposing);
     }
 
-    #region Windows Form Designer generated code
+        #region Windows Form Designer generated code
 
-    /// <summary>
-    /// Required method for Designer support - do not modify
-    /// the contents of this method with the code editor.
-    /// </summary>
-    private void InitializeComponent()
-    {
-      this.groupBoxDatos = new System.Windows.Forms.GroupBox();
-      this.dtpFechaNacimiento = new System.Windows.Forms.DateTimePicker();
-      this.txtEmail = new System.Windows.Forms.TextBox();
-      this.txtTelefono = new System.Windows.Forms.TextBox();
-      this.txtNombre = new System.Windows.Forms.TextBox();
-      this.lblFechaNacimiento = new System.Windows.Forms.Label();
-      this.lblEmail = new System.Windows.Forms.Label();
-      this.lblTelefono = new System.Windows.Forms.Label();
-      this.lblNombre = new System.Windows.Forms.Label();
-      this.btnAgregar = new System.Windows.Forms.Button();
-      this.btnEliminar = new System.Windows.Forms.Button();
-      this.btnBuscar = new System.Windows.Forms.Button();
-      this.btnMostrarTodos = new System.Windows.Forms.Button();
-      this.btnLimpiar = new System.Windows.Forms.Button();
-      this.lstContactos = new System.Windows.Forms.ListBox();
-      this.lblContactos = new System.Windows.Forms.Label();
-      this.txtBuscar = new System.Windows.Forms.TextBox();
-      this.lblBuscar = new System.Windows.Forms.Label();
-      this.groupBoxDatos.SuspendLayout();
-      this.SuspendLayout();
-      // 
-      // groupBoxDatos
-      // 
-      this.groupBoxDatos.Controls.Add(this.dtpFechaNacimiento);
-      this.groupBoxDatos.Controls.Add(this.txtEmail);
-      this.groupBoxDatos.Controls.Add(this.txtTelefono);
-      this.groupBoxDatos.Controls.Add(this.txtNombre);
-      this.groupBoxDatos.Controls.Add(this.lblFechaNacimiento);
-      this.groupBoxDatos.Controls.Add(this.lblEmail);
-      this.groupBoxDatos.Controls.Add(this.lblTelefono);
-      this.groupBoxDatos.Controls.Add(this.lblNombre);
-      this.groupBoxDatos.Location = new System.Drawing.Point(12, 12);
-      this.groupBoxDatos.Name = "groupBoxDatos";
-      this.groupBoxDatos.Size = new System.Drawing.Size(350, 180);
-      this.groupBoxDatos.TabIndex = 0;
-      this.groupBoxDatos.TabStop = false;
-      this.groupBoxDatos.Text = "Datos del Contacto";
-      // 
-      // dtpFechaNacimiento
-      // 
-      this.dtpFechaNacimiento.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-      this.dtpFechaNacimiento.Location = new System.Drawing.Point(140, 140);
-      this.dtpFechaNacimiento.Name = "dtpFechaNacimiento";
-      this.dtpFechaNacimiento.Size = new System.Drawing.Size(190, 27);
-      this.dtpFechaNacimiento.TabIndex = 7;
-      // 
-      // txtEmail
-      // 
-      this.txtEmail.Location = new System.Drawing.Point(140, 100);
-      this.txtEmail.Name = "txtEmail";
-      this.txtEmail.Size = new System.Drawing.Size(190, 27);
-      this.txtEmail.TabIndex = 6;
-      // 
-      // txtTelefono
-      // 
-      this.txtTelefono.Location = new System.Drawing.Point(140, 65);
-      this.txtTelefono.Name = "txtTelefono";
-      this.txtTelefono.Size = new System.Drawing.Size(190, 27);
-      this.txtTelefono.TabIndex = 5;
-      // 
-      // txtNombre
-      // 
-      this.txtNombre.Location = new System.Drawing.Point(140, 30);
-      this.txtNombre.Name = "txtNombre";
-      this.txtNombre.Size = new System.Drawing.Size(190, 27);
-      this.txtNombre.TabIndex = 4;
-      // 
-      // lblFechaNacimiento
-      // 
-      this.lblFechaNacimiento.AutoSize = true;
-      this.lblFechaNacimiento.Location = new System.Drawing.Point(15, 145);
-      this.lblFechaNacimiento.Name = "lblFechaNacimiento";
-      this.lblFechaNacimiento.Size = new System.Drawing.Size(119, 20);
-      this.lblFechaNacimiento.TabIndex = 3;
-      this.lblFechaNacimiento.Text = "Fecha Nacimiento:";
-      // 
-      // lblEmail
-      // 
-      this.lblEmail.AutoSize = true;
-      this.lblEmail.Location = new System.Drawing.Point(15, 103);
-      this.lblEmail.Name = "lblEmail";
-      this.lblEmail.Size = new System.Drawing.Size(49, 20);
-      this.lblEmail.TabIndex = 2;
-      this.lblEmail.Text = "Email:";
-      // 
-      // lblTelefono
-      // 
-      this.lblTelefono.AutoSize = true;
-      this.lblTelefono.Location = new System.Drawing.Point(15, 68);
-      this.lblTelefono.Name = "lblTelefono";
-      this.lblTelefono.Size = new System.Drawing.Size(70, 20);
-      this.lblTelefono.TabIndex = 1;
-      this.lblTelefono.Text = "Teléfono:";
-      // 
-      // lblNombre
-      // 
-      this.lblNombre.AutoSize = true;
-      this.lblNombre.Location = new System.Drawing.Point(15, 33);
-      this.lblNombre.Name = "lblNombre";
-      this.lblNombre.Size = new System.Drawing.Size(67, 20);
-      this.lblNombre.TabIndex = 0;
-      this.lblNombre.Text = "Nombre:";
-      // 
-      // btnAgregar
-      // 
-      this.btnAgregar.Location = new System.Drawing.Point(12, 210);
-      this.btnAgregar.Name = "btnAgregar";
-      this.btnAgregar.Size = new System.Drawing.Size(110, 35);
-      this.btnAgregar.TabIndex = 1;
-      this.btnAgregar.Text = "Agregar";
-      this.btnAgregar.UseVisualStyleBackColor = true;
-      this.btnAgregar.Click += new System.EventHandler(this.btnAgregar_Click);
-      // 
-      // btnEliminar
-      // 
-      this.btnEliminar.Location = new System.Drawing.Point(130, 210);
-      this.btnEliminar.Name = "btnEliminar";
-      this.btnEliminar.Size = new System.Drawing.Size(110, 35);
-      this.btnEliminar.TabIndex = 2;
-      this.btnEliminar.Text = "Eliminar";
-      this.btnEliminar.UseVisualStyleBackColor = true;
-      this.btnEliminar.Click += new System.EventHandler(this.btnEliminar_Click);
-      // 
-      // btnBuscar
-      // 
-      this.btnBuscar.Location = new System.Drawing.Point(250, 275);
-      this.btnBuscar.Name = "btnBuscar";
-      this.btnBuscar.Size = new System.Drawing.Size(110, 35);
-      this.btnBuscar.TabIndex = 3;
-      this.btnBuscar.Text = "Buscar";
-      this.btnBuscar.UseVisualStyleBackColor = true;
-      this.btnBuscar.Click += new System.EventHandler(this.btnBuscar_Click);
-      // 
-      // btnMostrarTodos
-      // 
-      this.btnMostrarTodos.Location = new System.Drawing.Point(12, 320);
-      this.btnMostrarTodos.Name = "btnMostrarTodos";
-      this.btnMostrarTodos.Size = new System.Drawing.Size(150, 35);
-      this.btnMostrarTodos.TabIndex = 4;
-      this.btnMostrarTodos.Text = "Mostrar Todos";
-      this.btnMostrarTodos.UseVisualStyleBackColor = true;
-      this.btnMostrarTodos.Click += new System.EventHandler(this.btnMostrarTodos_Click);
-      // 
-      // btnLimpiar
-      // 
-      this.btnLimpiar.Location = new System.Drawing.Point(250, 210);
-      this.btnLimpiar.Name = "btnLimpiar";
-      this.btnLimpiar.Size = new System.Drawing.Size(110, 35);
-      this.btnLimpiar.TabIndex = 5;
-      this.btnLimpiar.Text = "Limpiar";
-      this.btnLimpiar.UseVisualStyleBackColor = true;
-      this.btnLimpiar.Click += new System.EventHandler(this.btnLimpiar_Click);
-      // 
-      // lstContactos
-      // 
-      this.lstContactos.FormattingEnabled = true;
-      this.lstContactos.HorizontalScrollbar = true;
-      this.lstContactos.ItemHeight = 20;
-      this.lstContactos.Location = new System.Drawing.Point(380, 40);
-      this.lstContactos.Name = "lstContactos";
-      this.lstContactos.Size = new System.Drawing.Size(550, 404);
-      this.lstContactos.TabIndex = 6;
-      // 
-      // lblContactos
-      // 
-      this.lblContactos.AutoSize = true;
-      this.lblContactos.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-      this.lblContactos.Location = new System.Drawing.Point(380, 12);
-      this.lblContactos.Name = "lblContactos";
-      this.lblContactos.Size = new System.Drawing.Size(172, 23);
-      this.lblContactos.TabIndex = 7;
-      this.lblContactos.Text = "Lista de Contactos:";
-      // 
-      // txtBuscar
-      // 
-      this.txtBuscar.Location = new System.Drawing.Point(80, 279);
-      this.txtBuscar.Name = "txtBuscar";
-      this.txtBuscar.Size = new System.Drawing.Size(160, 27);
-      this.txtBuscar.TabIndex = 8;
-      // 
-      // lblBuscar
-      // 
-      this.lblBuscar.AutoSize = true;
-      this.lblBuscar.Location = new System.Drawing.Point(12, 282);
-      this.lblBuscar.Name = "lblBuscar";
-      this.lblBuscar.Size = new System.Drawing.Size(58, 20);
-      this.lblBuscar.TabIndex = 9;
-      this.lblBuscar.Text = "Buscar:";
-      // 
-      // frmAgenda
-      // 
-      this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 20F);
-      this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-      this.ClientSize = new System.Drawing.Size(950, 470);
-      this.Controls.Add(this.lblBuscar);
-      this.Controls.Add(this.txtBuscar);
-      this.Controls.Add(this.lblContactos);
-      this.Controls.Add(this.lstContactos);
-      this.Controls.Add(this.btnLimpiar);
-      this.Controls.Add(this.btnMostrarTodos);
-      this.Controls.Add(this.btnBuscar);
-      this.Controls.Add(this.btnEliminar);
-      this.Controls.Add(this.btnAgregar);
-      this.Controls.Add(this.groupBoxDatos);
-      this.Name = "frmAgenda";
-      this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-      this.Text = "Agenda de Contactos";
-      this.groupBoxDatos.ResumeLayout(false);
-      this.groupBoxDatos.PerformLayout();
-      this.ResumeLayout(false);
-      this.PerformLayout();
-    }
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            groupBoxDatos = new GroupBox();
+            dtpFechaNacimiento = new DateTimePicker();
+            txtEmail = new TextBox();
+            txtTelefono = new TextBox();
+            txtNombre = new TextBox();
+            lblFechaNacimiento = new Label();
+            lblEmail = new Label();
+            lblTelefono = new Label();
+            lblNombre = new Label();
+            btnAgregar = new Button();
+            btnEliminar = new Button();
+            btnBuscar = new Button();
+            btnMostrarTodos = new Button();
+            btnLimpiar = new Button();
+            lstContactos = new ListBox();
+            lblContactos = new Label();
+            txtBuscar = new TextBox();
+            lblBuscar = new Label();
+            btnFavorito = new Button();
+            groupBoxDatos.SuspendLayout();
+            SuspendLayout();
+            // 
+            // groupBoxDatos
+            // 
+            groupBoxDatos.Controls.Add(dtpFechaNacimiento);
+            groupBoxDatos.Controls.Add(txtEmail);
+            groupBoxDatos.Controls.Add(txtTelefono);
+            groupBoxDatos.Controls.Add(txtNombre);
+            groupBoxDatos.Controls.Add(lblFechaNacimiento);
+            groupBoxDatos.Controls.Add(lblEmail);
+            groupBoxDatos.Controls.Add(lblTelefono);
+            groupBoxDatos.Controls.Add(lblNombre);
+            groupBoxDatos.Location = new Point(15, 15);
+            groupBoxDatos.Margin = new Padding(4, 4, 4, 4);
+            groupBoxDatos.Name = "groupBoxDatos";
+            groupBoxDatos.Padding = new Padding(4, 4, 4, 4);
+            groupBoxDatos.Size = new Size(438, 225);
+            groupBoxDatos.TabIndex = 0;
+            groupBoxDatos.TabStop = false;
+            groupBoxDatos.Text = "Datos del Contacto";
+            // 
+            // dtpFechaNacimiento
+            // 
+            dtpFechaNacimiento.Format = DateTimePickerFormat.Short;
+            dtpFechaNacimiento.Location = new Point(175, 175);
+            dtpFechaNacimiento.Margin = new Padding(4, 4, 4, 4);
+            dtpFechaNacimiento.Name = "dtpFechaNacimiento";
+            dtpFechaNacimiento.Size = new Size(236, 31);
+            dtpFechaNacimiento.TabIndex = 7;
+            // 
+            // txtEmail
+            // 
+            txtEmail.Location = new Point(175, 125);
+            txtEmail.Margin = new Padding(4, 4, 4, 4);
+            txtEmail.Name = "txtEmail";
+            txtEmail.Size = new Size(236, 31);
+            txtEmail.TabIndex = 6;
+            // 
+            // txtTelefono
+            // 
+            txtTelefono.Location = new Point(175, 81);
+            txtTelefono.Margin = new Padding(4, 4, 4, 4);
+            txtTelefono.Name = "txtTelefono";
+            txtTelefono.Size = new Size(236, 31);
+            txtTelefono.TabIndex = 5;
+            // 
+            // txtNombre
+            // 
+            txtNombre.Location = new Point(175, 38);
+            txtNombre.Margin = new Padding(4, 4, 4, 4);
+            txtNombre.Name = "txtNombre";
+            txtNombre.Size = new Size(236, 31);
+            txtNombre.TabIndex = 4;
+            // 
+            // lblFechaNacimiento
+            // 
+            lblFechaNacimiento.AutoSize = true;
+            lblFechaNacimiento.Location = new Point(19, 181);
+            lblFechaNacimiento.Margin = new Padding(4, 0, 4, 0);
+            lblFechaNacimiento.Name = "lblFechaNacimiento";
+            lblFechaNacimiento.Size = new Size(156, 25);
+            lblFechaNacimiento.TabIndex = 3;
+            lblFechaNacimiento.Text = "Fecha Nacimiento:";
+            // 
+            // lblEmail
+            // 
+            lblEmail.AutoSize = true;
+            lblEmail.Location = new Point(19, 129);
+            lblEmail.Margin = new Padding(4, 0, 4, 0);
+            lblEmail.Name = "lblEmail";
+            lblEmail.Size = new Size(58, 25);
+            lblEmail.TabIndex = 2;
+            lblEmail.Text = "Email:";
+            // 
+            // lblTelefono
+            // 
+            lblTelefono.AutoSize = true;
+            lblTelefono.Location = new Point(19, 85);
+            lblTelefono.Margin = new Padding(4, 0, 4, 0);
+            lblTelefono.Name = "lblTelefono";
+            lblTelefono.Size = new Size(83, 25);
+            lblTelefono.TabIndex = 1;
+            lblTelefono.Text = "Teléfono:";
+            // 
+            // lblNombre
+            // 
+            lblNombre.AutoSize = true;
+            lblNombre.Location = new Point(19, 41);
+            lblNombre.Margin = new Padding(4, 0, 4, 0);
+            lblNombre.Name = "lblNombre";
+            lblNombre.Size = new Size(82, 25);
+            lblNombre.TabIndex = 0;
+            lblNombre.Text = "Nombre:";
+            // 
+            // btnAgregar
+            // 
+            btnAgregar.Location = new Point(15, 262);
+            btnAgregar.Margin = new Padding(4, 4, 4, 4);
+            btnAgregar.Name = "btnAgregar";
+            btnAgregar.Size = new Size(138, 44);
+            btnAgregar.TabIndex = 1;
+            btnAgregar.Text = "Agregar";
+            btnAgregar.UseVisualStyleBackColor = true;
+            btnAgregar.Click += btnAgregar_Click;
+            // 
+            // btnEliminar
+            // 
+            btnEliminar.Location = new Point(162, 262);
+            btnEliminar.Margin = new Padding(4, 4, 4, 4);
+            btnEliminar.Name = "btnEliminar";
+            btnEliminar.Size = new Size(138, 44);
+            btnEliminar.TabIndex = 2;
+            btnEliminar.Text = "Eliminar";
+            btnEliminar.UseVisualStyleBackColor = true;
+            btnEliminar.Click += btnEliminar_Click;
+            // 
+            // btnBuscar
+            // 
+            btnBuscar.Location = new Point(312, 344);
+            btnBuscar.Margin = new Padding(4, 4, 4, 4);
+            btnBuscar.Name = "btnBuscar";
+            btnBuscar.Size = new Size(138, 44);
+            btnBuscar.TabIndex = 3;
+            btnBuscar.Text = "Buscar";
+            btnBuscar.UseVisualStyleBackColor = true;
+            btnBuscar.Click += btnBuscar_Click;
+            // 
+            // btnMostrarTodos
+            // 
+            btnMostrarTodos.Location = new Point(15, 400);
+            btnMostrarTodos.Margin = new Padding(4, 4, 4, 4);
+            btnMostrarTodos.Name = "btnMostrarTodos";
+            btnMostrarTodos.Size = new Size(188, 44);
+            btnMostrarTodos.TabIndex = 4;
+            btnMostrarTodos.Text = "Mostrar Todos";
+            btnMostrarTodos.UseVisualStyleBackColor = true;
+            btnMostrarTodos.Click += btnMostrarTodos_Click;
+            // 
+            // btnLimpiar
+            // 
+            btnLimpiar.Location = new Point(312, 262);
+            btnLimpiar.Margin = new Padding(4, 4, 4, 4);
+            btnLimpiar.Name = "btnLimpiar";
+            btnLimpiar.Size = new Size(138, 44);
+            btnLimpiar.TabIndex = 5;
+            btnLimpiar.Text = "Limpiar";
+            btnLimpiar.UseVisualStyleBackColor = true;
+            btnLimpiar.Click += btnLimpiar_Click;
+            // 
+            // lstContactos
+            // 
+            lstContactos.FormattingEnabled = true;
+            lstContactos.HorizontalScrollbar = true;
+            lstContactos.ItemHeight = 25;
+            lstContactos.Location = new Point(475, 50);
+            lstContactos.Margin = new Padding(4, 4, 4, 4);
+            lstContactos.Name = "lstContactos";
+            lstContactos.Size = new Size(686, 504);
+            lstContactos.TabIndex = 6;
+            // 
+            // lblContactos
+            // 
+            lblContactos.AutoSize = true;
+            lblContactos.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            lblContactos.Location = new Point(475, 15);
+            lblContactos.Margin = new Padding(4, 0, 4, 0);
+            lblContactos.Name = "lblContactos";
+            lblContactos.Size = new Size(190, 28);
+            lblContactos.TabIndex = 7;
+            lblContactos.Text = "Lista de Contactos:";
+            // 
+            // txtBuscar
+            // 
+            txtBuscar.Location = new Point(100, 349);
+            txtBuscar.Margin = new Padding(4, 4, 4, 4);
+            txtBuscar.Name = "txtBuscar";
+            txtBuscar.Size = new Size(199, 31);
+            txtBuscar.TabIndex = 8;
+            // 
+            // lblBuscar
+            // 
+            lblBuscar.AutoSize = true;
+            lblBuscar.Location = new Point(15, 352);
+            lblBuscar.Margin = new Padding(4, 0, 4, 0);
+            lblBuscar.Name = "lblBuscar";
+            lblBuscar.Size = new Size(67, 25);
+            lblBuscar.TabIndex = 9;
+            lblBuscar.Text = "Buscar:";
+            // 
+            // btnFavorito
+            // 
+            btnFavorito.Location = new Point(12, 451);
+            btnFavorito.Name = "btnFavorito";
+            btnFavorito.Size = new Size(191, 40);
+            btnFavorito.TabIndex = 10;
+            btnFavorito.Text = "Contacto Favorito";
+            btnFavorito.UseVisualStyleBackColor = true;
+            btnFavorito.Click += btnFavorito_Click;
+            // 
+            // frmAgenda
+            // 
+            AutoScaleDimensions = new SizeF(10F, 25F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(1188, 588);
+            Controls.Add(btnFavorito);
+            Controls.Add(lblBuscar);
+            Controls.Add(txtBuscar);
+            Controls.Add(lblContactos);
+            Controls.Add(lstContactos);
+            Controls.Add(btnLimpiar);
+            Controls.Add(btnMostrarTodos);
+            Controls.Add(btnBuscar);
+            Controls.Add(btnEliminar);
+            Controls.Add(btnAgregar);
+            Controls.Add(groupBoxDatos);
+            Margin = new Padding(4, 4, 4, 4);
+            Name = "frmAgenda";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Agenda de Contactos";
+            Load += frmAgenda_Load;
+            groupBoxDatos.ResumeLayout(false);
+            groupBoxDatos.PerformLayout();
+            ResumeLayout(false);
+            PerformLayout();
+        }
 
-    #endregion
+        #endregion
 
-    private System.Windows.Forms.GroupBox groupBoxDatos;
+        private System.Windows.Forms.GroupBox groupBoxDatos;
     private System.Windows.Forms.DateTimePicker dtpFechaNacimiento;
     private System.Windows.Forms.TextBox txtEmail;
     private System.Windows.Forms.TextBox txtTelefono;
@@ -261,5 +294,6 @@
     private System.Windows.Forms.Label lblContactos;
     private System.Windows.Forms.TextBox txtBuscar;
     private System.Windows.Forms.Label lblBuscar;
-  }
+        private Button btnFavorito;
+    }
 }
